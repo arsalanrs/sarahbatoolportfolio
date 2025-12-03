@@ -96,7 +96,7 @@ export default function Algorithm() {
               
               <p className="mb-3 font-semibold">3. Check for Alarm Symptoms:</p>
               <p className="mb-3 text-sm">Weight loss, anemia, vomiting, jaundice, epigastric mass, age ≥ 55 with new onset symptoms, or continuous pain.</p>
-              <p className="mb-5 text-sm">Consider the possibility of Barrett's esophagus, atrophic gastritis, pernicious anemia, or upper gastrointestinal cancer if any alarm symptoms present</p>
+              <p className="mb-5 text-sm">Consider the possibility of Barrett&apos;s esophagus, atrophic gastritis, pernicious anemia, or upper gastrointestinal cancer if any alarm symptoms present</p>
               
               <p className="mb-3 font-semibold">4. Medication Review</p>
               <p className="mb-3 text-sm">Non-steroidal anti-inflammatory drugs (NSAIDs), aspirin, steroids, theophyllines, calcium antagonists.</p>
@@ -250,7 +250,7 @@ export default function Algorithm() {
               <p className="mb-3 font-semibold">2. Find Best Evidence</p>
               <p className="mb-2 font-semibold text-sm mt-3">Identify Resources</p>
               <ul className="pl-5 mb-3 space-y-1.5 text-sm">
-                <li>Individual experience, intuition, and peers' viewpoints</li>
+                <li>Individual experience, intuition, and peers&apos; viewpoints</li>
                 <li>Publications: books, reports, journals</li>
                 <li>Electronic Databases: MEDLINE, EMBASE, CENTRAL, etc.</li>
               </ul>
@@ -286,7 +286,7 @@ export default function Algorithm() {
               <ul className="pl-5 mb-0 space-y-1.5 text-sm">
                 <li>Assess appropriateness and quality of evidence</li>
                 <li>Review application costs and patient response</li>
-                <li>Consider changes in clinician's thoughts and skills and any other limitations</li>
+                <li>Consider changes in clinician&apos;s thoughts and skills and any other limitations</li>
               </ul>
             </div>
           </div>
