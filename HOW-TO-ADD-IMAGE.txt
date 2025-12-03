@@ -1,0 +1,51 @@
+═══════════════════════════════════════════════════════════════
+  HOW TO ADD YOUR IMAGE - QUICK GUIDE
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Upload image to Google Drive
+  → Go to drive.google.com
+  → Upload your image
+  → Right-click image → "Get link"
+  → Set sharing to "Anyone with the link can view"
+  → Copy the link
+
+STEP 2: Convert the link
+  Your link looks like:
+    https://drive.google.com/file/d/FILE_ID/view?usp=sharing
+  
+  Extract the FILE_ID (the long string between /d/ and /view)
+  
+  Convert to:
+    https://drive.google.com/uc?export=view&id=FILE_ID
+
+STEP 3: Update line 9 in section-about-me.html
+  
+  FIND THIS LINE:
+  ─────────────────────────────────────────────────────────────
+  <img src="YOUR_IMAGE_URL_HERE" alt="Sarah Batool" ... />
+  ─────────────────────────────────────────────────────────────
+  
+  REPLACE "YOUR_IMAGE_URL_HERE" with your converted URL:
+  ─────────────────────────────────────────────────────────────
+  <img src="https://drive.google.com/uc?export=view&id=YOUR_FILE_ID" alt="Sarah Batool" ... />
+  ─────────────────────────────────────────────────────────────
+
+EXAMPLE:
+  If your Google Drive link is:
+    https://drive.google.com/file/d/1a2b3c4d5e6f7g8h9i0j/view?usp=sharing
+  
+  Then your FILE_ID is: 1a2b3c4d5e6f7g8h9i0j
+  
+  Use this URL in your code:
+    https://drive.google.com/uc?export=view&id=1a2b3c4d5e6f7g8h9i0j
+
+═══════════════════════════════════════════════════════════════
+
+ALTERNATIVE: Use Imgur (Easier)
+  → Go to imgur.com
+  → Upload your image
+  → Right-click image → "Copy image address"
+  → Use that URL directly (no conversion needed!)
+
+═══════════════════════════════════════════════════════════════
+
